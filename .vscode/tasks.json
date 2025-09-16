@@ -1,0 +1,51 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "dev",
+			"problemMatcher": [],
+			"label": "npm: dev",
+			"detail": "vite"
+		},
+		{
+			"type": "npm",
+			"script": "install",
+			"group": "clean",
+			"problemMatcher": [],
+			"label": "npm: install",
+			"detail": "install dependencies from package"
+		},
+		{
+			"type": "npm",
+			"script": "bootstrap",
+			"problemMatcher": [],
+			"label": "npm: bootstrap",
+			"detail": "pnpm install"
+		},
+		{
+			"type": "npm",
+			"script": "build",
+			"group": "build",
+			"problemMatcher": [],
+			"label": "npm: build",
+			"detail": "cross-env NODE_ENV=production vite build && esno ./build/script/postBuild.ts"
+		},
+		{
+			"type": "npm",
+			"script": "build:release",
+			"group": "build",
+			"problemMatcher": [],
+			"label": "npm: build:release",
+			"detail": "node ./build.cjs"
+		},
+		{
+			"type": "npm",
+			"script": "build:test",
+			"group": "build",
+			"problemMatcher": [],
+			"label": "npm: build:test",
+			"detail": "cross-env vite build --mode test && esno ./build/script/postBuild.ts"
+		}
+	]
+}

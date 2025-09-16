@@ -1,0 +1,109 @@
+[
+  {
+    "value": "3182",
+    "label": "Al Daayen",
+    "children": []
+  },
+  {
+    "value": "3183",
+    "label": "Al Khor",
+    "children": [
+      {
+        "value": "89856",
+        "label": "Al Ghuwayrīyah"
+      },
+      {
+        "value": "89858",
+        "label": "Al Khawr"
+      }
+    ]
+  },
+  {
+    "value": "3177",
+    "label": "Al Rayyan Municipality",
+    "children": [
+      {
+        "value": "89861",
+        "label": "Ar Rayyān"
+      },
+      {
+        "value": "89869",
+        "label": "Umm Bāb"
+      }
+    ]
+  },
+  {
+    "value": "3179",
+    "label": "Al Wakrah",
+    "children": [
+      {
+        "value": "89859",
+        "label": "Al Wakrah"
+      },
+      {
+        "value": "89860",
+        "label": "Al Wukayr"
+      },
+      {
+        "value": "89868",
+        "label": "Musay‘īd"
+      }
+    ]
+  },
+  {
+    "value": "3178",
+    "label": "Al-Shahaniya",
+    "children": [
+      {
+        "value": "89857",
+        "label": "Al Jumaylīyah"
+      },
+      {
+        "value": "89863",
+        "label": "Ash Shīḩānīyah"
+      },
+      {
+        "value": "89865",
+        "label": "Dukhān"
+      }
+    ]
+  },
+  {
+    "value": "3181",
+    "label": "Doha",
+    "children": [
+      {
+        "value": "89864",
+        "label": "Doha"
+      }
+    ]
+  },
+  {
+    "value": "3180",
+    "label": "Madinat ash Shamal",
+    "children": [
+      {
+        "value": "89862",
+        "label": "Ar Ruways"
+      },
+      {
+        "value": "89866",
+        "label": "Fuwayriţ"
+      },
+      {
+        "value": "89867",
+        "label": "Madīnat ash Shamāl"
+      }
+    ]
+  },
+  {
+    "value": "3184",
+    "label": "Umm Salal Municipality",
+    "children": [
+      {
+        "value": "89870",
+        "label": "Umm Şalāl Muḩammad"
+      }
+    ]
+  }
+]

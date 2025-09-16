@@ -1,0 +1,63 @@
+export default {
+  button: {
+    cancel: 'Cancel',
+    test: 'TestConnect',
+    save: 'Save',
+    edit: 'Edit',
+    add: 'Add',
+    del: 'Delete',
+  },
+  form: {
+    type: 'Device Type',
+    number: 'DeviceNo',
+    name: 'Device Name',
+    host: 'Host',
+    port: 'Port',
+    freq: 'Step',
+    parent: 'ParentDevice',
+    protocol: 'Protocol',
+    model: 'Model',
+    brand: 'Manufacturers',
+    create: 'Creation Time',
+    org: 'Field Station',
+    slave: 'Slave',
+  },
+  table: {
+    name: 'Device Name',
+    number: 'DeviceNo',
+    org: 'Station',
+    type: 'Device Type',
+    parent: 'Parent Device',
+  },
+  search: {
+    base: 'Station',
+    type: 'Device Type',
+    number: 'DeviceNo',
+  },
+  message: {
+    saveSuccess: 'Save Success',
+    sory: 'Sorry',
+    congra: 'Congratulations',
+    description1: 'Please enter the port number and try again!',
+    description2: 'Please enter your mailing address and try again!',
+    description3: 'Connection successful!',
+    description4: 'Connection failed! Please check the parameters',
+    confirm: {
+      delete: 'The device will be deleted immediately',
+      tip: 'May cause misalignment of field station data,',
+      question: 'Does it continue?',
+      nochose: 'Please select the device to be deleted first',
+    },
+    deleteSuccess: 'Deleted successfully',
+  },
+  title: {
+    table: 'Devices Management',
+    modal: {
+      edit: 'Edit Device',
+      add: 'Add Device',
+    },
+  },
+  action: {
+    btn1: 'Operation',
+  },
+};
